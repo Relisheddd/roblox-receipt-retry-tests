@@ -3,10 +3,10 @@
 A plain-Luau receipt decision harness for duplicate delivery, data readiness, unknown products, and failed/uncertain durable grants.
 
 ## Who it's for
-Claude Code users maintaining Roblox developer products who want to exercise the existing server receipt logic without attempting live purchases.
+Coding-agent users maintaining Roblox developer products who want to exercise the existing server receipt logic without attempting live purchases.
 
 ## Install
-Copy the `roblox-receipt-retry-tests` folder into `~/.claude/skills/`. You can copy its module/tests into your own game repository only after reviewing the proposed changes.
+Keep the complete skill folder (`SKILL.md`, `scripts/`, and `tests/`) in the skills location supported by your coding agent. Copy modules/tests into your game repository only after reviewing and approving the proposed changes.
 
 ## Example prompts
 - “Audit my ProcessReceipt logic for duplicate PurchaseId grants; show findings before editing.”
